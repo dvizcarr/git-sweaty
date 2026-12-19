@@ -12923,6 +12923,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21384327377",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 22,
+      "name": "Night Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21399649441",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -24331,11 +24340,20 @@
           "distance": 8073.1,
           "elevation_gain": 0.0,
           "moving_time": 2475.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21399649441"
+          ],
+          "count": 1,
+          "distance": 8063.3,
+          "elevation_gain": 0.0,
+          "moving_time": 2472.0
         }
       }
     }
   },
-  "generated_at": "2026-12-18T19:21:30.789155+00:00",
+  "generated_at": "2026-12-19T18:57:22.089287+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42090665",
   "repo": "dvizcarr/git-sweaty",
