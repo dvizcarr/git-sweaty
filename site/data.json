@@ -12968,6 +12968,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21505293254",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21529568886",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 19,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21529568883",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -24421,11 +24439,29 @@
           "distance": 6467.1,
           "elevation_gain": 0.0,
           "moving_time": 1956.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21529568886"
+          ],
+          "count": 1,
+          "distance": 8055.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2436.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21529568883"
+          ],
+          "count": 1,
+          "distance": 9669.3,
+          "elevation_gain": 0.0,
+          "moving_time": 2924.0
         }
       }
     }
   },
-  "generated_at": "2026-12-30T23:42:56.584047+00:00",
+  "generated_at": "2026-12-31T21:07:16.975696+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/42090665",
   "repo": "dvizcarr/git-sweaty",
